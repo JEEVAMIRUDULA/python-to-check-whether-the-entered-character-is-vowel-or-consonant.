@@ -1,0 +1,1 @@
+# python-to-check-whether-the-entered-character-is-vowel-or-consonant.
